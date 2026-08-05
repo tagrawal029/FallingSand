@@ -1,6 +1,10 @@
-# FallingSand
+# Falling Sand
 
-Consolidated collection. Subfolders:
+Falling sand physics simulation with interactive particle display.
 
-- SandLab/
-- SandDisplay/
+## Overview
+A cellular automaton-style simulation where particles fall and interact according to simple physics rules.
+
+## Contents
+- `SandLab/` - simulation logic
+- `SandDisplay/` - visual rendering
