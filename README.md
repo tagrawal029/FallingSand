@@ -4,10 +4,7 @@ A falling sand simulation in Java. You pick a material and draw it onto the grid
 
 ## Files
 
-- `SandLab.java` has the grid and the rules for how each particle moves.
-- `SandDisplay.java` draws the grid and handles the mouse and the material buttons.
-
-The `SandLab/` and `SandDisplay/` folders hold copies of the same two files.
+`SandLab.java` has the grid and the rules for how each particle moves. `SandDisplay.java` draws the grid and handles the mouse and the material buttons. The `SandLab/` and `SandDisplay/` folders hold copies of the same two files.
 
 ## Run it
 
